@@ -1,0 +1,25 @@
+{
+  "name": "teli-ai-userbot",
+  "version": "2.0.0",
+  "description": "Serverless 24/7 Solo Telegram AI Userbot on Cloudflare Workers, D1 (SQL), and Durable Objects",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "deploy": "wrangler deploy",
+    "secrets": "wrangler secret bulk secrets.json",
+    "dev": "wrangler dev",
+    "build": "tsc --noEmit",
+    "test": "node --test tests/secrets.test.mjs"
+  },
+  "dependencies": {
+    "@mtcute/html-parser": "latest",
+    "@mtcute/wasm": "latest",
+    "@mtcute/web": "latest"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "latest",
+    "esbuild": "^0.28.2",
+    "typescript": "latest",
+    "wrangler": "latest"
+  }
+}
